@@ -15,7 +15,7 @@ export const Display = ({ value, hasLost, isLive, hasWon }) => {
       return () => clearInterval(timer)
     }
     return setTime(0)
-  }, [isLive, time])
+  }, [hasLost, hasWon, isLive, time])
 
   function renderDisplay() {
     if (value) {

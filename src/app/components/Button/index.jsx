@@ -21,9 +21,9 @@ const Button = ({ row, col, state, value, onClick, onContext, isRed }) => {
   return (
     <Wrapper
       onClick={() => onClick(row, col)}
-      isVisible={state === CellState.visible}
+      $isVisible={state === CellState.visible}
       className={`value-${value}`}
-      isRed={isRed}
+      $isRed={isRed}
       onContextMenu={onContext(row, col)}
     >
       {renderContent()}
