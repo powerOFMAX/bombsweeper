@@ -13,14 +13,14 @@ export const Wrapper = styled.div`
   font-weight: bold;
   font-size: 20px;
 
-  ${(props) => props.isVisible && `
+  ${(props) => props.$isVisible && `
     border-color: ${props.theme.colors.gray};
     border-width: 1px;
     padding: 3px;
     // margin-left: 3px;
   `};
 
-  ${(props) => props.isRed && `
+  ${(props) => props.$isRed && `
     background-color: red;
   `}
 

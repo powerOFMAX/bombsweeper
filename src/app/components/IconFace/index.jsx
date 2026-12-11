@@ -26,7 +26,6 @@ const IconFace = ({ onClick, hasLost, hasWon }) => {
   )
 }
 
-
 IconFace.propTypes = {
   onClick: PropTypes.func.isRequired,
   hasLost: PropTypes.bool,

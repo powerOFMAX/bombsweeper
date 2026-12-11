@@ -86,7 +86,6 @@ const checkIfCellIsNotBomb = (cell) => cell && (cell.state === CellState.unpress
  */
 const checkIfCellHasFlag = (cell) => (cell.state === CellState.visible) || (cell.state === CellState.flag)
 
-
 /**
  *  Generate the cells / Place Bombs and calculate the bombs
  *  positions for each cell
@@ -158,7 +157,6 @@ export const generateCells = () => {
 
   return cells
 }
-
 
 /**
  *
